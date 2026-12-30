@@ -130,40 +130,43 @@ Building intelligent applications, AI-powered solutions and modern web experienc
 
 ### 💻 Full-Stack & Software Development
 
+
+### 🏥 Full-Stack & Software Development
+
 <table>
 <tr>
 <td width="50%">
-<h3>Samvidha Attendance</h3>
-<p>Attendance management application with backend and database integration.</p>
-<a href="https://github.com/KadariUday/Samvidha_Attendance">View Repository →</a>
+<h3>🏥 Sri Karuna Hospital Management System</h3>
+<p>A hospital management application designed to streamline healthcare operations, patient information management and hospital workflows.</p>
+<a href="https://github.com/KadariUday">View GitHub →</a>
 </td>
 <td width="50%">
-<h3>Smart Rural Health</h3>
-<p>Healthcare application project with backend services and a frontend interface.</p>
-<a href="https://github.com/KadariUday">Explore Repository →</a>
+<h3>📋 Samvidha Attendance</h3>
+<p>Attendance management application with backend services and database integration.</p>
+<a href="https://github.com/KadariUday/Samvidha_Attendance">View Repository →</a>
 </td>
 </tr>
 <tr>
 <td width="50%">
-<h3>Snap2Shop</h3>
-<p>Visual clothing retrieval using CLIP-based image embeddings and similarity matching.</p>
-<a href="https://portfolio-three-gold-qjx62pvrmw.vercel.app/">View Portfolio →</a>
+<h3>🩺 Smart Rural Health</h3>
+<p>Healthcare application featuring frontend and backend development.</p>
+<a href="https://github.com/KadariUday">View GitHub →</a>
 </td>
 <td width="50%">
-<h3>Lumina Weather AI</h3>
-<p>Weather application integrating API-based information and modern frontend development.</p>
+<h3>👕 Snap2Shop</h3>
+<p>AI-based clothing image retrieval using CLIP embeddings and visual similarity matching.</p>
+<a href="https://portfolio-three-gold-qjx62pvrmw.vercel.app/">View Portfolio →</a>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<h3>🌦️ Lumina Weather AI</h3>
+<p>Weather application integrating API-based weather information and frontend development.</p>
 <a href="https://portfolio-three-gold-qjx62pvrmw.vercel.app/">View Portfolio →</a>
 </td>
 </tr>
 </table>
 
-<div align="center">
-
-<a href="https://github.com/KadariUday?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_All_Projects-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
 
 ---
 
