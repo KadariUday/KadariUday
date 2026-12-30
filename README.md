@@ -89,6 +89,7 @@ I'm a Computer Science student passionate about Artificial Intelligence, softwar
 
 ---
 
+
 ## 🚀 Featured Projects
 
 A selection of projects demonstrating my interests in AI engineering, backend development and full-stack application development.
@@ -99,11 +100,11 @@ A selection of projects demonstrating my interests in AI engineering, backend de
 <tr>
 <td width="50%" valign="top">
 
-### 🚀 CareerForge-AI
+<h3>🚀 CareerForge-AI</h3>
 
-AI-powered career intelligence platform featuring skill-gap analysis, career recommendations, Machine Learning, Deep Learning, personalized learning roadmaps and an interactive React dashboard.
+<p>AI-powered career intelligence platform featuring skill-gap analysis, career recommendations, Machine Learning, Deep Learning, personalized learning roadmaps and an interactive React dashboard.</p>
 
-**Focus:** AI | ML | Career Intelligence
+<p><strong>Focus:</strong> AI | ML | Career Intelligence</p>
 
 <a href="https://github.com/KadariUday/CareerForge-AI">
 <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github"/>
@@ -112,11 +113,11 @@ AI-powered career intelligence platform featuring skill-gap analysis, career rec
 </td>
 <td width="50%" valign="top">
 
-### 🧠 PromptPilot
+<h3>🧠 PromptPilot</h3>
 
-AI-powered application focused on prompt-driven workflows and intelligent interactions.
+<p>AI-powered application focused on prompt-driven workflows and intelligent interactions.</p>
 
-**Focus:** Generative AI | Prompt Engineering
+<p><strong>Focus:</strong> Generative AI | Prompt Engineering</p>
 
 <a href="https://github.com/KadariUday/PromptPilot">
 <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github"/>
@@ -124,14 +125,15 @@ AI-powered application focused on prompt-driven workflows and intelligent intera
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-### 🩺 MediMap-AI
+<h3>🩺 MediMap-AI</h3>
 
-Healthcare-focused application demonstrating AI-oriented software development.
+<p>Healthcare-focused application demonstrating AI-oriented software development.</p>
 
-**Focus:** AI | Healthcare Technology
+<p><strong>Focus:</strong> AI | Healthcare Technology</p>
 
 <a href="https://github.com/KadariUday/MediMap-AI">
 <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github"/>
@@ -140,11 +142,11 @@ Healthcare-focused application demonstrating AI-oriented software development.
 </td>
 <td width="50%" valign="top">
 
-### 👕 Snap2Shop
+<h3>👕 Snap2Shop</h3>
 
-Visual clothing retrieval application using CLIP-based image embeddings and similarity matching.
+<p>Visual clothing retrieval application using CLIP-based image embeddings and similarity matching.</p>
 
-**Focus:** Computer Vision | CLIP | AI
+<p><strong>Focus:</strong> Computer Vision | CLIP | AI</p>
 
 <a href="https://portfolio-three-gold-qjx62pvrmw.vercel.app/">
 <img src="https://img.shields.io/badge/View_Portfolio-2563EB?style=for-the-badge&logo=vercel"/>
@@ -160,11 +162,11 @@ Visual clothing retrieval application using CLIP-based image embeddings and simi
 <tr>
 <td width="50%" valign="top">
 
-### 🏥 Sri Karuna Hospital Management System
+<h3>🏥 Sri Karuna Hospital Management System</h3>
 
-Hospital management application designed to streamline healthcare operations, patient information management and hospital workflows.
+<p>Hospital management application designed to streamline healthcare operations, patient information management and hospital workflows.</p>
 
-**Focus:** Full-Stack Development | Database Management
+<p><strong>Focus:</strong> Full-Stack Development | Database Management</p>
 
 <a href="https://github.com/KadariUday/Sri-Karuna-Hospital">
 <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github"/>
@@ -173,11 +175,11 @@ Hospital management application designed to streamline healthcare operations, pa
 </td>
 <td width="50%" valign="top">
 
-### 📋 Samvidha Attendance
+<h3>📋 Samvidha Attendance</h3>
 
-Attendance management application with backend services and database integration.
+<p>Attendance management application with backend services and database integration.</p>
 
-**Focus:** Backend Development | Database Integration
+<p><strong>Focus:</strong> Backend Development | Database Integration</p>
 
 <a href="https://github.com/KadariUday/Samvidha_Attendance">
 <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github"/>
@@ -185,14 +187,15 @@ Attendance management application with backend services and database integration
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-### 🌦️ Lumina Weather AI
+<h3>🌦️ Lumina Weather AI</h3>
 
-Weather application integrating API-based weather information and frontend development.
+<p>Weather application integrating API-based weather information and frontend development.</p>
 
-**Focus:** JavaScript | API Integration | Frontend
+<p><strong>Focus:</strong> JavaScript | API Integration | Frontend</p>
 
 <a href="https://github.com/KadariUday/Lumina-Weather-AI">
 <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github"/>
@@ -201,11 +204,11 @@ Weather application integrating API-based weather information and frontend devel
 </td>
 <td width="50%" valign="top">
 
-### ☁️ Cloud Privacy Multi-Agent
+<h3>☁️ Cloud Privacy Multi-Agent</h3>
 
-A project exploring multi-agent approaches to cloud privacy.
+<p>A project exploring multi-agent approaches to cloud privacy.</p>
 
-**Focus:** Cloud Computing | Multi-Agent Systems
+<p><strong>Focus:</strong> Cloud Computing | Multi-Agent Systems</p>
 
 <a href="https://github.com/KadariUday/Cloud-Privacy-Multi-Agent">
 <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github"/>
@@ -223,19 +226,30 @@ A project exploring multi-agent approaches to cloud privacy.
 
 </div>
 
+
 ---
+
+
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=KadariUday&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KadariUday&theme=github_dark" alt="GitHub Statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KadariUday&layout=compact&theme=github_dark&hide_border=true&langs_count=8"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KadariUday&theme=github_dark" alt="Repository Languages"/>
+
+<br/><br/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=KadariUday&theme=github_dark" alt="Most Commit Languages"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=KadariUday&theme=github_dark&utcOffset=5.5" alt="Productive Time"/>
 
 </div>
 
+
 ---
+
 
 ## 🔥 Contribution Streak
 
@@ -255,15 +269,30 @@ A project exploring multi-agent approaches to cloud privacy.
 
 </div>
 
+
 ---
 
 ## 🏆 GitHub Achievements
 
+
+
+
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=KadariUday&theme=algolia&no-frame=true&no-bg=true&margin-w=5&row=1" width="100%" alt="GitHub Trophies"/>
+<a href="https://github.com/KadariUday?tab=repositories">
+<img src="https://img.shields.io/badge/Public_Repositories-Explore-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://github.com/KadariUday?tab=stars">
+<img src="https://img.shields.io/badge/GitHub-Stars-F5C542?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+<a href="https://github.com/KadariUday">
+<img src="https://img.shields.io/badge/Contribution_Activity-View-238636?style=for-the-badge&logo=github"/>
+</a>
 
 </div>
+
 
 ---
 
