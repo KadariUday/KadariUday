@@ -138,12 +138,19 @@ Building intelligent applications, AI-powered solutions and modern web experienc
 <td width="50%">
 <h3>🏥 Sri Karuna Hospital Management System</h3>
 <p>A hospital management application designed to streamline healthcare operations, patient information management and hospital workflows.</p>
-<a href="https://github.com/KadariUday">View GitHub →</a>
+<a href="(https://github.com/KadariUday/Sri-Karuna-Hospital.git)">View GitHub →</a>
 </td>
 <td width="50%">
 <h3>📋 Samvidha Attendance</h3>
 <p>Attendance management application with backend services and database integration.</p>
 <a href="https://github.com/KadariUday/Samvidha_Attendance">View Repository →</a>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<h3>CareerForge AI 🚀</h3>
+<p>AI-powered career intelligence platform featuring skill-gap analysis, career recommendations, Machine Learning, Deep Learning, personalized learning roadmaps, and an interactive React dashboard.</p>
+<a href="(https://github.com/KadariUday/Lumina-Weather-AI.git)">View Portfolio →</a>
 </td>
 </tr>
 <tr>
@@ -162,7 +169,7 @@ Building intelligent applications, AI-powered solutions and modern web experienc
 <td width="50%">
 <h3>🌦️ Lumina Weather AI</h3>
 <p>Weather application integrating API-based weather information and frontend development.</p>
-<a href="https://portfolio-three-gold-qjx62pvrmw.vercel.app/">View Portfolio →</a>
+<a href="(https://github.com/KadariUday/Lumina-Weather-AI.git)">View Portfolio →</a>
 </td>
 </tr>
 </table>
